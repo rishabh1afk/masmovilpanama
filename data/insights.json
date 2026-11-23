@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-16T07:04:50.818717+00:00",
+ "generated_at": "2026-11-23T08:05:00.053135+00:00",
  "rules_version": 5,
  "coverage": {
-  "n_items": 2063,
-  "n_app": 1007,
-  "n_app_issue": 178,
-  "n_nonapp": 400,
-  "start": "2026-08-18",
-  "end": "2026-11-16",
+  "n_items": 2120,
+  "n_app": 974,
+  "n_app_issue": 170,
+  "n_nonapp": 414,
+  "start": "2026-08-25",
+  "end": "2026-11-23",
   "channels": {
-   "App Store": 75,
-   "Facebook": 79,
-   "Google Play": 912,
-   "Instagram": 590,
-   "TikTok": 139,
-   "X": 268
+   "App Store": 72,
+   "Facebook": 83,
+   "Google Play": 882,
+   "Instagram": 653,
+   "TikTok": 177,
+   "X": 253
   }
  },
  "method": {
@@ -26,8 +26,8 @@
  "categories": [
   {
    "category": "Bugs & Technical Issues",
-   "n": 73,
-   "pct": 7.2,
+   "n": 69,
+   "pct": 7.1,
    "subissues": [
     "bug_errors",
     "bug_login",
@@ -38,8 +38,8 @@
   },
   {
    "category": "Payments & Transactions",
-   "n": 53,
-   "pct": 5.3,
+   "n": 51,
+   "pct": 5.2,
    "subissues": [
     "pay_failed",
     "pay_extra_day",
@@ -53,7 +53,7 @@
   {
    "category": "Account & Services",
    "n": 39,
-   "pct": 3.9,
+   "pct": 4.0,
    "subissues": [
     "acct_rewards",
     "acct_plans",
@@ -63,8 +63,8 @@
   },
   {
    "category": "Connectivity & Accessibility",
-   "n": 17,
-   "pct": 1.7,
+   "n": 14,
+   "pct": 1.4,
    "subissues": [
     "conn_data_required",
     "conn_update"
@@ -72,18 +72,17 @@
   },
   {
    "category": "UX & Navigation",
-   "n": 13,
-   "pct": 1.3,
+   "n": 10,
+   "pct": 1.0,
    "subissues": [
     "ux_slow",
-    "ux_confusing",
-    "ux_ads"
+    "ux_confusing"
    ]
   },
   {
    "category": "Missing Features",
-   "n": 12,
-   "pct": 1.2,
+   "n": 10,
+   "pct": 1.0,
    "subissues": [
     "feat_request",
     "feat_share_balance"
@@ -91,8 +90,8 @@
   },
   {
    "category": "Non-app / service issues",
-   "n": 400,
-   "pct": 19.4,
+   "n": 414,
+   "pct": 19.5,
    "subissues": [
     "svc_network",
     "svc_pricing",
@@ -106,21 +105,21 @@
    "category": "Bugs & Technical Issues",
    "label": "App blocked by security check ('modified app', USB debugging / Developer Options, VPN)",
    "severity": 3,
-   "n": 15,
-   "pct": 1.5,
+   "n": 13,
+   "pct": 1.3,
    "pct_base": "app feedback",
-   "pct_complaints": 8.4,
-   "n_rule": 11,
+   "pct_complaints": 7.6,
+   "n_rule": 9,
    "n_embedding": 4,
-   "n_negative": 15,
+   "n_negative": 13,
    "n_requests": 2,
    "channels": {
-    "Google Play": 14,
+    "Google Play": 12,
     "Instagram": 1
    },
    "priority": "High",
-   "priority_score": 45,
-   "first_seen": "2026-08-20",
+   "priority_score": 39,
+   "first_seen": "2026-08-26",
    "last_seen": "2026-11-07",
    "quotes": [
     {
@@ -171,21 +170,21 @@
    "category": "Bugs & Technical Issues",
    "label": "Can't log in / sign-in & verification code failures",
    "severity": 3,
-   "n": 20,
+   "n": 19,
    "pct": 2.0,
    "pct_base": "app feedback",
    "pct_complaints": 11.2,
-   "n_rule": 17,
+   "n_rule": 16,
    "n_embedding": 3,
-   "n_negative": 20,
+   "n_negative": 19,
    "n_requests": 0,
    "channels": {
-    "Google Play": 18,
+    "Google Play": 17,
     "App Store": 2
    },
    "priority": "High",
-   "priority_score": 60,
-   "first_seen": "2026-08-23",
+   "priority_score": 57,
+   "first_seen": "2026-08-25",
    "last_seen": "2026-11-11",
    "quotes": [
     {
@@ -198,20 +197,20 @@
      "method": "rule"
     },
     {
-     "es": "la app a mejorado mucho, pero no puedo entrar a la banca en línea sí se me acaba la data, en Digicel sí se me acababa la data no había problema yo tenía la banca en línea y recargaba de una, aquí se acabó la data y se acabó todo",
-     "en": "the app has improved a lot, but I can not enter the banking online if I run out of data, in Digicel yes I was running out of data no problem I had the banking online and recharged one, here the data is finished and it's all over",
-     "channel": "Google Play",
-     "date": "23 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=09f9ff5c-6a1d-4258-a84a-780fed7acb0f",
-     "rating": 3.0,
-     "method": "rule"
-    },
-    {
      "es": "como es posible que me quedo sin datos y no puedo entrar la app a recargar porque no tengo Internet osea si voy a entrar a recargar es porque obviamente no tengo Internet pero la app requiere Internet para ingresar",
      "en": "as it is possible that I run out of data and I can not enter the app to reload because I do not have Internet so if I am going to go to reload it is because obviously I do not have Internet but the app requires Internet to enter",
      "channel": "Google Play",
      "date": "11 Nov 2026",
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=23541b61-1bba-4bce-9fdb-3d9f7ead9f3c",
+     "rating": 1.0,
+     "method": "rule"
+    },
+    {
+     "es": "desde que actualicé noche podido entrar, me dice que no es mi contraseña, restablezco contraseña y nada, intento por OTP (código por SmS) y nada, envía error entonces. Llame al operador y tampoco pudo resolverme.",
+     "en": "Since I updated the night I was able to enter, it tells me that it is not my password, I reset password and nothing, I try OTP (code by SmS) and nothing, it sends error then. Call the operator and it could not solve me either.",
+     "channel": "Google Play",
+     "date": "31 Oct 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=d2319e7a-347e-40bb-8e21-b0f440660034",
      "rating": 1.0,
      "method": "rule"
     }
@@ -229,7 +228,7 @@
    "n": 3,
    "pct": 0.3,
    "pct_base": "app feedback",
-   "pct_complaints": 1.7,
+   "pct_complaints": 1.8,
    "n_rule": 3,
    "n_embedding": 0,
    "n_negative": 3,
@@ -272,22 +271,22 @@
    "category": "Bugs & Technical Issues",
    "label": "Errors / 'under maintenance' / features not working",
    "severity": 2,
-   "n": 35,
+   "n": 34,
    "pct": 3.5,
    "pct_base": "app feedback",
-   "pct_complaints": 19.7,
-   "n_rule": 34,
+   "pct_complaints": 20.0,
+   "n_rule": 33,
    "n_embedding": 1,
-   "n_negative": 35,
+   "n_negative": 34,
    "n_requests": 1,
    "channels": {
     "Google Play": 28,
-    "App Store": 7
+    "App Store": 6
    },
    "priority": "High",
-   "priority_score": 70,
-   "first_seen": "2026-08-18",
-   "last_seen": "2026-11-11",
+   "priority_score": 68,
+   "first_seen": "2026-08-25",
+   "last_seen": "2026-11-21",
    "quotes": [
     {
      "es": "Mala, no sirve para lo que realmente se necesita, no entiendo porqué sugieren el uso de la aplicación para realizar pagos si para eso es lo que menos sirve; llevo 4 meses intentando hacer pagos con la tarjeta de crédito y no he podido realizarlos a través la aplicación.",
@@ -308,17 +307,6 @@
      "method": "rule"
     },
     {
-     "es": "d primero estaba bien ,ahora está horrible siempre q intento pagar con 5 l opción del día gratis ,sale isq en mantenimiento q x Keria ,y hacen eso para obligar a comprar d 6 o pagar 5$ x 5 días ,son un asco d telefonía y la señal ni se diga👎",
-     "en": "d first it was okay, now it's horrible whenever I try to pay with 5 l free day option ,sale isq in maintenance q x Keria ,and they do that to force to buy d 6 or pay 5$ x 5 days ,it's disgusting to phone and the signal doesn't say",
-     "channel": "Google Play",
-     "date": "20 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=c77c178d-9eaf-4b7e-b3cb-246c5aca86d4",
-     "rating": 2.0,
-     "method": "rule"
-    }
-   ],
-   "request_quotes": [
-    {
      "es": "muy mal, cuando recargas en el app con saldo de tarjeta y quieres meter un plan te dise q solo acepta yappy o debido, cuando deberían aceptar el saldo de tarjeta si no pa q tienen la opción de recargar pues si no sirve para nada",
      "en": "very bad, when you reload in the app with card balance and you want to enter a plan you design q only accept yappy or due, when they should accept the card balance if not pa q they have the option to recharge because if it is not useful for nothing",
      "channel": "Google Play",
@@ -328,6 +316,7 @@
      "method": "rule"
     }
    ],
+   "request_quotes": [],
    "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=00cb30d1-59ad-448b-84e8-3564b89772a8",
    "user_need": "An app that opens and completes tasks without generic 'Error' / 'Algo salió mal' messages",
    "product_change": "Replace generic errors with specific, actionable messages; instrument crash/error analytics by screen and app version; prioritise errors on payment and promo screens, where most of these reports sit"
@@ -376,9 +365,9 @@
    "n": 18,
    "pct": 1.8,
    "pct_base": "app feedback",
-   "pct_complaints": 10.1,
-   "n_rule": 16,
-   "n_embedding": 2,
+   "pct_complaints": 10.6,
+   "n_rule": 15,
+   "n_embedding": 3,
    "n_negative": 18,
    "n_requests": 0,
    "channels": {
@@ -389,8 +378,8 @@
    },
    "priority": "High",
    "priority_score": 54,
-   "first_seen": "2026-08-23",
-   "last_seen": "2026-11-13",
+   "first_seen": "2026-08-28",
+   "last_seen": "2026-11-17",
    "quotes": [
     {
      "es": "@MasMovilPanama  @AsepPanama  tengo una denuncia el día de hoy me contacte a través de la app por un problema devuna tarjeta, sin embargo me hackearon mi número de WhatsApp y solicitaban dinero a otras personas.\n\nPero todo fue por contarlo a través del app de Mas Móvil.",
@@ -430,22 +419,22 @@
    "category": "Payments & Transactions",
    "label": "Recharge bonus ('día extra' / extra days) not selectable or not applied",
    "severity": 2,
-   "n": 16,
-   "pct": 1.6,
+   "n": 14,
+   "pct": 1.4,
    "pct_base": "app feedback",
-   "pct_complaints": 9.0,
-   "n_rule": 14,
+   "pct_complaints": 8.2,
+   "n_rule": 12,
    "n_embedding": 2,
-   "n_negative": 15,
+   "n_negative": 13,
    "n_requests": 2,
    "channels": {
-    "Google Play": 9,
+    "Google Play": 7,
     "Instagram": 6,
     "X": 1
    },
    "priority": "Medium",
-   "priority_score": 32,
-   "first_seen": "2026-08-20",
+   "priority_score": 28,
+   "first_seen": "2026-09-20",
    "last_seen": "2026-11-06",
    "quotes": [
     {
@@ -544,7 +533,7 @@
    "n": 6,
    "pct": 0.6,
    "pct_base": "app feedback",
-   "pct_complaints": 3.4,
+   "pct_complaints": 3.5,
    "n_rule": 6,
    "n_embedding": 0,
    "n_negative": 6,
@@ -599,7 +588,7 @@
    "n": 8,
    "pct": 0.8,
    "pct_base": "app feedback",
-   "pct_complaints": 4.5,
+   "pct_complaints": 4.7,
    "n_rule": 7,
    "n_embedding": 1,
    "n_negative": 7,
@@ -665,7 +654,7 @@
    "n": 13,
    "pct": 1.3,
    "pct_base": "app feedback",
-   "pct_complaints": 7.3,
+   "pct_complaints": 7.6,
    "n_rule": 13,
    "n_embedding": 0,
    "n_negative": 12,
@@ -757,7 +746,7 @@
    "n": 2,
    "pct": 0.2,
    "pct_base": "app feedback",
-   "pct_complaints": 1.1,
+   "pct_complaints": 1.2,
    "n_rule": 2,
    "n_embedding": 0,
    "n_negative": 1,
@@ -799,23 +788,23 @@
    "category": "Account & Services",
    "label": "Rewards (premios, cupones, puntos, giros) unclear, expiring or not delivered",
    "severity": 1,
-   "n": 30,
-   "pct": 3.0,
+   "n": 31,
+   "pct": 3.2,
    "pct_base": "app feedback",
-   "pct_complaints": 16.9,
-   "n_rule": 30,
+   "pct_complaints": 18.2,
+   "n_rule": 31,
    "n_embedding": 0,
-   "n_negative": 29,
+   "n_negative": 30,
    "n_requests": 3,
    "channels": {
-    "Google Play": 25,
+    "Google Play": 26,
     "App Store": 3,
     "Instagram": 2
    },
    "priority": "Medium",
-   "priority_score": 30,
+   "priority_score": 31,
    "first_seen": "2026-09-01",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-11-20",
    "quotes": [
     {
      "es": "Decepcionado de esta compañia de mas movil. engañan a la gente con premios falsos. estaba acumulando puntos en la aplicación para reclamar el celular y cuando me faltaba poco me quitaron los puntos y eliminaron los premios eso fue un descaro. y todo sin previo aviso. eso es una estafa y engaño descarado.",
@@ -836,12 +825,12 @@
      "method": "rule"
     },
     {
-     "es": "Tenía más de 4,000 puntos y con la última actualización me los robaron y me los dejaron en 308 puntos, esto no es correcto, los puntos acumulados pertenecen al cliente y no a la empresa, lo peor es que no informan sobre estos cambios afectando a los usuarios.",
-     "en": "I had more than 4,000 points and with the latest update they were stolen and left at 308 points, this is not correct, the accumulated points belong to the customer and not to the company, the worst is that they do not report these changes affecting the users.",
+     "es": "Una pregunta, no se por que, pero no puedo ver mis puntos más, de las recargas que hago, antes si podía e iba por 500 puntos, pero después de la siguiente recarga, me sale diciendo que \"Np se encuentra el token de autenticación\" y no puedo ver mis puntos, ayúdenme",
+     "en": "One question, I don't know why, but I can't see my points anymore, of the recharges I do, before if I could and I went for 500 points, but after the next reload, it comes out to me saying that \"Np is the authentication token\" and I can't see my points, help me",
      "channel": "Google Play",
-     "date": "05 Nov 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=fc6a36a7-8219-4b4f-892c-08dbdf755c1c",
-     "rating": 1.0,
+     "date": "20 Nov 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=b39ecb00-a2ff-48cc-8222-fd5b63d3b413",
+     "rating": 4.0,
      "method": "rule"
     }
    ],
@@ -874,20 +863,20 @@
    "category": "Account & Services",
    "label": "Plans / packages: can't find, buy or change in app",
    "severity": 2,
-   "n": 5,
-   "pct": 0.5,
+   "n": 4,
+   "pct": 0.4,
    "pct_base": "app feedback",
-   "pct_complaints": 2.8,
-   "n_rule": 4,
+   "pct_complaints": 2.4,
+   "n_rule": 3,
    "n_embedding": 1,
-   "n_negative": 3,
-   "n_requests": 2,
+   "n_negative": 2,
+   "n_requests": 3,
    "channels": {
-    "Google Play": 5
+    "Google Play": 4
    },
    "priority": "Low",
-   "priority_score": 10,
-   "first_seen": "2026-08-20",
+   "priority_score": 8,
+   "first_seen": "2026-09-23",
    "last_seen": "2026-11-10",
    "quotes": [
     {
@@ -900,15 +889,6 @@
      "method": "rule"
     },
     {
-     "es": "Mi antepenintima compra fue un chasco y tube qué comprar un paquete adicional por no explicae bien las promociones",
-     "en": "My antepenintima purchase was a shock and tube what to buy an additional package by not explaining the promotions well",
-     "channel": "Google Play",
-     "date": "20 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=eaa3c9e8-da90-47cf-8170-036e5f709c66",
-     "rating": 1.0,
-     "method": "rule"
-    },
-    {
      "es": "La app es buena pero hay 2 cosas que serían buenas 1. Si tengo saldo para comprar un paquete de datos pero me quede sin data y en el momento no tengo opción a un WiFi no puedo hacer nada necesito data para entrar al app y comprar el paquete o el plan de datos. 2. Sería bueno q colocarán la hora en q se hace la compra d",
      "en": "The app is good but there are 2 things that would be good 1. If I have balance to buy a data package but I run out of data and at the moment I have no choice to a WiFi I can not do anything I need data to enter the app and buy the package or data plan. 2. It would be good to place the time in which the purchase of the ",
      "channel": "Google Play",
@@ -916,6 +896,15 @@
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=28b35cf0-b326-4489-a956-c4a0e198f8b0",
      "rating": 4.0,
      "method": "rule"
+    },
+    {
+     "es": "Me encanta soy usuario de ustedes y de tigo me parece que deberían también poner dentro del app un medidor en tiempo real de cuanto se ha consumido de data, minutos o hot-spot aparte de que ya tienen la fecha de vencimiento del plan que eso está excelente adicional hise actualización de un chip de claro hace ya 1 mes y",
+     "en": "I love I'm a user of you and you think you should also put inside the app a real-time meter of how much you have consumed of data, minutes or hot-spot apart from that you already have the expiration date of the plan that that is excellent additional had update of a clear chip already 1 month ago and unfortunately in yo",
+     "channel": "Google Play",
+     "date": "25 Oct 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=3585899b-de40-4673-9ff3-1ddf9d108792",
+     "rating": 5.0,
+     "method": "embedding"
     }
    ],
    "request_quotes": [],
@@ -931,7 +920,7 @@
    "n": 2,
    "pct": 0.2,
    "pct_base": "app feedback",
-   "pct_complaints": 1.1,
+   "pct_complaints": 1.2,
    "n_rule": 2,
    "n_embedding": 0,
    "n_negative": 2,
@@ -964,21 +953,21 @@
    "category": "Connectivity & Accessibility",
    "label": "App needs mobile data / doesn't work on Wi-Fi or with zero balance",
    "severity": 3,
-   "n": 16,
-   "pct": 1.6,
+   "n": 13,
+   "pct": 1.3,
    "pct_base": "app feedback",
-   "pct_complaints": 9.0,
-   "n_rule": 13,
+   "pct_complaints": 7.6,
+   "n_rule": 10,
    "n_embedding": 3,
-   "n_negative": 14,
-   "n_requests": 5,
+   "n_negative": 12,
+   "n_requests": 4,
    "channels": {
-    "Google Play": 14,
+    "Google Play": 11,
     "App Store": 2
    },
    "priority": "High",
-   "priority_score": 48,
-   "first_seen": "2026-08-20",
+   "priority_score": 39,
+   "first_seen": "2026-09-12",
    "last_seen": "2026-11-11",
    "quotes": [
     {
@@ -991,20 +980,20 @@
      "method": "rule"
     },
     {
-     "es": "Es inservible si no tienes data o Wifi para poder comprar la data que necesitas obtener si lo comparas con Tigo que sí lo permite. Adicional no funciona con la depuración de USB activada.",
-     "en": "It's useless if you don't have data or Wifi to be able to buy the data you need to get if you compare it to Tigo that allows it. Additional does not work with USB debugging enabled.",
-     "channel": "Google Play",
-     "date": "20 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=0dbd1980-e436-4653-99f9-9c6c630b3945",
-     "rating": 1.0,
-     "method": "rule"
-    },
-    {
      "es": "se supone que la app te regala un día de data gratis si recargas desde la app. ¿cómo recargo desde la app, si no tengo data o internet y por los mismo voy a recargar data?",
      "en": "the app is supposed to give you a day of free data if you reload from the app. how do I charge from the app, if I don't have data or internet and for them I will reload data?",
      "channel": "Google Play",
      "date": "12 Sep 2026",
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=ea0ded8f-2465-425b-aa16-ff5715474851",
+     "rating": 1.0,
+     "method": "rule"
+    },
+    {
+     "es": "sean un poco inteligentes como recargar o adquirir data si la app no se puede usar sin data son unos ignorantes todos no tienen wifi brutos",
+     "en": "be a little smart like reloading or acquiring data if the app cannot be used without data are ignorant everyone does not have raw wifi",
+     "channel": "Google Play",
+     "date": "25 Sep 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=cc9029ff-91e6-4be8-8176-250aa2f4e27e",
      "rating": 1.0,
      "method": "rule"
     }
@@ -1020,13 +1009,13 @@
      "method": "rule"
     },
     {
-     "es": "Esta bien la App pero me gustaria que te dejara entrar y recargar sin datos.",
-     "en": "It's okay with the app, but I'd like to let you in and reload without data.",
+     "es": "Como puñetaaa recargo, si no me muestra los planes de data. Más de una hora en eso y nada. Solo sale que tengo que seguir intentando. Arreglen eso que de nada sirve esa app si cada que uno entra da problemas",
+     "en": "If you don't show me the data plans, you'll just have to keep trying, if you don't show me the data plans. More than an hour on that and nothing.",
      "channel": "Google Play",
-     "date": "22 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=16463aed-ee55-4b83-b90c-c1fd6c561c82",
-     "rating": 4.0,
-     "method": "rule"
+     "date": "15 Sep 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=20f2ba89-5d01-46a2-89c5-aab600d6117b",
+     "rating": 1.0,
+     "method": "embedding"
     }
    ],
    "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=7cfdb9f2-cf1f-44ca-b4fc-c1afc25631e5",
@@ -1041,7 +1030,7 @@
    "n": 2,
    "pct": 0.2,
    "pct_base": "app feedback",
-   "pct_complaints": 1.1,
+   "pct_complaints": 1.2,
    "n_rule": 2,
    "n_embedding": 0,
    "n_negative": 2,
@@ -1079,51 +1068,6 @@
    "product_change": "Add release regression tests on payment flows; staged rollouts with crash/error gates"
   },
   {
-   "id": "ux_ads",
-   "category": "UX & Navigation",
-   "label": "Too many ads, pop-ups, notifications or SMS promos",
-   "severity": 1,
-   "n": 2,
-   "pct": 0.2,
-   "pct_base": "app feedback",
-   "pct_complaints": 1.1,
-   "n_rule": 2,
-   "n_embedding": 0,
-   "n_negative": 2,
-   "n_requests": 0,
-   "channels": {
-    "Google Play": 2
-   },
-   "priority": "Low",
-   "priority_score": 2,
-   "first_seen": "2026-08-18",
-   "last_seen": "2026-08-20",
-   "quotes": [
-    {
-     "es": "Cada ves que descargo la aplicación me envía error para entrar. si no tienen la plataforma en condiciones para uso masivo dejen de darle tanta publicidad.",
-     "en": "Every time I download the app sends me error to enter. If you don't have the platform in condition for mass use stop giving it so much publicity.",
-     "channel": "Google Play",
-     "date": "18 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=7bb16850-e609-4110-a7cd-b22d4a6ff782",
-     "rating": 1.0,
-     "method": "rule"
-    },
-    {
-     "es": "la función dela empresa es genial lo único que no estoy de acuerdo es en el exceso de notificaciones y publicidad no permiten el uso correcto del celular",
-     "en": "the function of the company is great the only thing that I don't agree with is in the excess of notifications and advertising do not allow the correct use of the cell phone",
-     "channel": "Google Play",
-     "date": "20 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=4ab988bd-2f06-4343-a2d1-b0ae7f2a3c72",
-     "rating": 5.0,
-     "method": "rule"
-    }
-   ],
-   "request_quotes": [],
-   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=7bb16850-e609-4110-a7cd-b22d4a6ff782",
-   "user_need": "Fewer notifications and ads",
-   "product_change": "Add notification preferences and frequency caps for promo pushes/SMS"
-  },
-  {
    "id": "ux_confusing",
    "category": "UX & Navigation",
    "label": "Hard to use / confusing navigation / worse after redesign",
@@ -1131,7 +1075,7 @@
    "n": 4,
    "pct": 0.4,
    "pct_base": "app feedback",
-   "pct_complaints": 2.2,
+   "pct_complaints": 2.4,
    "n_rule": 4,
    "n_embedding": 0,
    "n_negative": 4,
@@ -1183,21 +1127,21 @@
    "category": "UX & Navigation",
    "label": "Slow app / takes long to load",
    "severity": 1,
-   "n": 7,
-   "pct": 0.7,
+   "n": 6,
+   "pct": 0.6,
    "pct_base": "app feedback",
-   "pct_complaints": 3.9,
-   "n_rule": 6,
+   "pct_complaints": 3.5,
+   "n_rule": 5,
    "n_embedding": 1,
-   "n_negative": 7,
+   "n_negative": 6,
    "n_requests": 0,
    "channels": {
     "Google Play": 5,
-    "App Store": 2
+    "App Store": 1
    },
    "priority": "Low",
-   "priority_score": 7,
-   "first_seen": "2026-08-22",
+   "priority_score": 6,
+   "first_seen": "2026-08-26",
    "last_seen": "2026-11-01",
    "quotes": [
     {
@@ -1241,7 +1185,7 @@
    "n": 2,
    "pct": 0.2,
    "pct_base": "app feedback",
-   "pct_complaints": 1.1,
+   "pct_complaints": 1.2,
    "n_rule": 2,
    "n_embedding": 0,
    "n_negative": 2,
@@ -1284,21 +1228,21 @@
    "category": "Missing Features",
    "label": "Other explicit feature requests",
    "severity": 1,
-   "n": 10,
-   "pct": 1.0,
+   "n": 8,
+   "pct": 0.8,
    "pct_base": "app feedback",
-   "pct_complaints": 5.6,
-   "n_rule": 9,
+   "pct_complaints": 4.7,
+   "n_rule": 7,
    "n_embedding": 1,
-   "n_negative": 4,
-   "n_requests": 9,
+   "n_negative": 3,
+   "n_requests": 8,
    "channels": {
-    "Google Play": 9,
+    "Google Play": 7,
     "App Store": 1
    },
    "priority": "Low",
-   "priority_score": 10,
-   "first_seen": "2026-08-22",
+   "priority_score": 8,
+   "first_seen": "2026-08-28",
    "last_seen": "2026-11-04",
    "quotes": [
     {
@@ -1311,15 +1255,6 @@
      "method": "rule"
     },
     {
-     "es": "Sería bueno que se pudiera configurar el wi-fi y el internet de casa mediante la página web o la aplicación porque te manda para una aplicación que no está disponible en Panamá",
-     "en": "It would be good if you could configure the wi-fi and the home internet via the website or app because it sends you for an application that is not available in Panama",
-     "channel": "Google Play",
-     "date": "24 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=d24a6ad6-b60c-4f96-9a12-ea483cdc8db2",
-     "rating": 1.0,
-     "method": "rule"
-    },
-    {
      "es": "Deberían incluir los planes post pago y dar más promociones de data pre pago, no hay nada bueno, podrían tener promos de redes sociales, o WhatsApp por mes, cosas así",
      "en": "They should include post-payment plans and give more pre-paid data promotions, there's nothing good, they could have social media promos, or WhatsApp per month, things like that.",
      "channel": "Google Play",
@@ -1327,9 +1262,7 @@
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=ef677ed4-8e58-4a09-b159-db8ccc52972a",
      "rating": 3.0,
      "method": "rule"
-    }
-   ],
-   "request_quotes": [
+    },
     {
      "es": "Gracias por la app,pero si la idea es que uno recargue desde la app, entonces pongan que se pueda usar sin internetde que sirve tener esa app si no puedes reacargar,si no hay internet?",
      "en": "Thanks for the app,but if the idea is that one will reload from the app, then say that it can be used without internetde that it is useful to have that app if you can not reload,if there is no internet?",
@@ -1338,13 +1271,24 @@
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=71aa0874-5661-4ca7-8a09-c3d622ca08f5",
      "rating": 4.0,
      "method": "rule"
-    },
+    }
+   ],
+   "request_quotes": [
     {
      "es": "Buen servicio. Me gustaría que te de opciones directas de contactar con un asesor que no fuese Whatapp solamente.",
      "en": "Good service. I would like you to have direct options to contact a consultant other than Whatapp alone.",
      "channel": "App Store",
      "date": "30 Oct 2026",
      "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+     "rating": 5.0,
+     "method": "rule"
+    },
+    {
+     "es": "buena a pp solo que deberían poner que con 3 dolar uno pueda tener wassap por 4 días como antes",
+     "en": "good to pp only that should put that with 3 dollar one can have wassap for 4 days as before",
+     "channel": "Google Play",
+     "date": "03 Sep 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=b7d50850-34ed-4bef-b9e0-124047365adb",
      "rating": 5.0,
      "method": "rule"
     }
@@ -1358,26 +1302,26 @@
    "category": "Non-app / service issues",
    "label": "Network signal, coverage & outages",
    "severity": 2,
-   "n": 235,
-   "pct": 11.4,
+   "n": 244,
+   "pct": 11.5,
    "pct_base": "all feedback",
-   "pct_complaints": 58.8,
-   "n_rule": 235,
+   "pct_complaints": 58.9,
+   "n_rule": 244,
    "n_embedding": 0,
-   "n_negative": 197,
-   "n_requests": 23,
+   "n_negative": 209,
+   "n_requests": 22,
    "channels": {
-    "Instagram": 115,
-    "TikTok": 33,
-    "X": 33,
+    "Instagram": 122,
+    "TikTok": 37,
+    "X": 30,
     "Google Play": 26,
-    "Facebook": 23,
+    "Facebook": 24,
     "App Store": 5
    },
    "priority": "High",
-   "priority_score": 470,
-   "first_seen": "2026-08-20",
-   "last_seen": "2026-11-16",
+   "priority_score": 488,
+   "first_seen": "2026-08-25",
+   "last_seen": "2026-11-22",
    "quotes": [
     {
      "es": "a veces sale que no puedo pagar porque \"no tengo internet\", y hay veces en las que pago y no dan los puntos mas",
@@ -1398,11 +1342,11 @@
      "method": null
     },
     {
-     "es": "Increíble, todo preocupados x las personas y sale este muergano\nDe @FelipeChapman a pedir $ prestados y @Mayer a pedir Starlink a @elonmusk y no se había dado cuenta q nunca se cayó el internet y la señal de cel, solo se congestionó x un rato, y @MasMovilPanama activó Starlink https://t.co/sNCUSnUQFr",
-     "en": "Incredible, all worried x people and this muffled From @FelipeCappman to borrow $ and @Mayer to ask Starlink from @elonmusk and had not noticed that the internet and cell signal never fell, just got congested x for a while, and @MasMovilPanama activated Starlink https://t.co/sNCUSnUQFr",
+     "es": "@IDan1ela507 @MasMovilPanama Y ayer sábado andaban en mi barrio de Santa María, Betania ofreciendo Internet de alta velocidad en fibra optica, cuando aquí todavia ese sistema no funciona. A mi me lo vendieron hace 2 años diciendo que aquí ya funcionaba, pero solo trabaja el de cable coaxial. !Ladrones!",
+     "en": "@IDan1ela507 @MasMovilPanama And yesterday Saturday they were walking in my neighborhood of Santa Maria, Bethany offering high speed internet in optic fiber, when here still that system does not work. I was sold 2 years ago saying that it already worked here, but only the coaxial cable works. Thieves!",
      "channel": "X",
-     "date": "10 Oct 2026",
-     "url": "https://x.com/Adelmino1331/status/2108859655128838362",
+     "date": "22 Nov 2026",
+     "url": "https://x.com/FrankMR190864/status/2124610273411518896",
      "rating": null,
      "method": null
     }
@@ -1436,26 +1380,26 @@
    "category": "Non-app / service issues",
    "label": "Price increases, bill hikes & expensive plans",
    "severity": 2,
-   "n": 111,
-   "pct": 5.4,
+   "n": 113,
+   "pct": 5.3,
    "pct_base": "all feedback",
-   "pct_complaints": 27.8,
-   "n_rule": 111,
+   "pct_complaints": 27.3,
+   "n_rule": 113,
    "n_embedding": 0,
-   "n_negative": 92,
-   "n_requests": 6,
+   "n_negative": 95,
+   "n_requests": 5,
    "channels": {
     "Instagram": 60,
     "X": 21,
-    "Google Play": 17,
+    "Google Play": 18,
     "App Store": 6,
     "TikTok": 6,
-    "Facebook": 1
+    "Facebook": 2
    },
    "priority": "High",
-   "priority_score": 222,
-   "first_seen": "2026-08-23",
-   "last_seen": "2026-11-16",
+   "priority_score": 226,
+   "first_seen": "2026-08-25",
+   "last_seen": "2026-11-22",
    "quotes": [
     {
      "es": "Ustedes cómo proveedores son los peores de todos y de igual manera el Tigo, suben los precios y su velocidad es asquerosa y más con la limitación dia, y para rematar su aplicaciones  para los días extras pide tarjeta visa, etc, y yappi, no se puede con saldo. Además, su aplicación ni siquiera funciona como debe de ser,",
@@ -1514,26 +1458,26 @@
    "category": "Non-app / service issues",
    "label": "Customer service & call-centre experience",
    "severity": 2,
-   "n": 104,
-   "pct": 5.0,
+   "n": 110,
+   "pct": 5.2,
    "pct_base": "all feedback",
-   "pct_complaints": 26.0,
-   "n_rule": 104,
+   "pct_complaints": 26.6,
+   "n_rule": 110,
    "n_embedding": 0,
-   "n_negative": 89,
-   "n_requests": 13,
+   "n_negative": 96,
+   "n_requests": 12,
    "channels": {
-    "Instagram": 46,
-    "X": 29,
+    "Instagram": 53,
+    "X": 26,
     "Facebook": 17,
     "App Store": 7,
     "Google Play": 4,
-    "TikTok": 1
+    "TikTok": 3
    },
    "priority": "High",
-   "priority_score": 208,
-   "first_seen": "2026-08-20",
-   "last_seen": "2026-11-15",
+   "priority_score": 220,
+   "first_seen": "2026-08-28",
+   "last_seen": "2026-11-22",
    "quotes": [
     {
      "es": "No puedo registrarme. Me pide ingresar un código de verificación pero hace rato estoy esperándolo y nada que me llega",
@@ -1565,20 +1509,20 @@
    ],
    "request_quotes": [
     {
-     "es": "Es en serio ?Un equipo q viene defectuoso  vendido por ustedes y yo tengo q pagar si el problema es d software? Si el equipo lo tengo apenas desde el sábado y tengo todo una semana esperando q me solucionen reporte tras reporte y a última hora dicen q es el equip @MasMovilPanama https://t.co/18RDszrRS2",
-     "en": "Is it serious?A computer that is defective sold by you and I have to pay if the problem is software? If the computer I have it just since Saturday and I have a whole week waiting for it to solve report after report and at the last minute they say it is the team @MasMovilPanama https://t.co/18RDszrRS2",
-     "channel": "X",
-     "date": "21 Aug 2026",
-     "url": "https://x.com/starsfish13/status/2090878243976950238",
-     "rating": null,
-     "method": null
-    },
-    {
      "es": "Yo quiero saber cuántas veces tendré que contactar a su servicio al cliente por chat para que me dejen en visto ? Llevo 1 semana tratando de contactarlos porque estoy sin línea telefónica y nadie resuelve por ese chat, no les voy a pagar hasta que me arreglen eso!",
      "en": "I want to know how many times I will have to contact your customer service by chat to let me see ? I have been trying to contact them for 1 week because I am without phone line and nobody solves for that chat, I will not pay them until they fix that!",
      "channel": "Instagram",
      "date": "20 Oct 2026",
      "url": "https://www.instagram.com/p/DepNdr1syNb/",
+     "rating": null,
+     "method": null
+    },
+    {
+     "es": "Buen día, llevo desde miércoles esperando a que me activen mis 3 líneas de teléfono hice portabilidad y me dijeron que máximo 72 horas llevo más de eso esperando, mi línea la tengo para negocios y la necesitooooooo con urgencia y no me ayudan !!!",
+     "en": "Good day, I've been waiting since Wednesday for my 3 phone lines to be activated and I was told that maximum 72 hours I've been waiting for more of that, my line I have for business and I need it urgently and they don't help me !!!",
+     "channel": "Instagram",
+     "date": "05 Sep 2026",
+     "url": "https://www.instagram.com/p/DcRsmBEJCMv/",
      "rating": null,
      "method": null
     }
