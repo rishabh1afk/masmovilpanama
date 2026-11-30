@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-23T08:05:00.053135+00:00",
+ "generated_at": "2026-11-30T08:53:22.671766+00:00",
  "rules_version": 5,
  "coverage": {
-  "n_items": 2120,
-  "n_app": 974,
-  "n_app_issue": 170,
-  "n_nonapp": 414,
-  "start": "2026-08-25",
-  "end": "2026-11-23",
+  "n_items": 2129,
+  "n_app": 958,
+  "n_app_issue": 164,
+  "n_nonapp": 407,
+  "start": "2026-09-01",
+  "end": "2026-11-30",
   "channels": {
-   "App Store": 72,
-   "Facebook": 83,
-   "Google Play": 882,
-   "Instagram": 653,
-   "TikTok": 177,
-   "X": 253
+   "App Store": 82,
+   "Facebook": 78,
+   "Google Play": 856,
+   "Instagram": 682,
+   "TikTok": 193,
+   "X": 238
   }
  },
  "method": {
@@ -26,8 +26,8 @@
  "categories": [
   {
    "category": "Bugs & Technical Issues",
-   "n": 69,
-   "pct": 7.1,
+   "n": 63,
+   "pct": 6.6,
    "subissues": [
     "bug_errors",
     "bug_login",
@@ -38,8 +38,8 @@
   },
   {
    "category": "Payments & Transactions",
-   "n": 51,
-   "pct": 5.2,
+   "n": 52,
+   "pct": 5.4,
    "subissues": [
     "pay_failed",
     "pay_extra_day",
@@ -52,18 +52,18 @@
   },
   {
    "category": "Account & Services",
-   "n": 39,
-   "pct": 4.0,
+   "n": 43,
+   "pct": 4.5,
    "subissues": [
     "acct_rewards",
     "acct_plans",
-    "acct_usage",
-    "acct_lines"
+    "acct_lines",
+    "acct_usage"
    ]
   },
   {
    "category": "Connectivity & Accessibility",
-   "n": 14,
+   "n": 13,
    "pct": 1.4,
    "subissues": [
     "conn_data_required",
@@ -72,8 +72,8 @@
   },
   {
    "category": "UX & Navigation",
-   "n": 10,
-   "pct": 1.0,
+   "n": 8,
+   "pct": 0.8,
    "subissues": [
     "ux_slow",
     "ux_confusing"
@@ -81,8 +81,8 @@
   },
   {
    "category": "Missing Features",
-   "n": 10,
-   "pct": 1.0,
+   "n": 9,
+   "pct": 0.9,
    "subissues": [
     "feat_request",
     "feat_share_balance"
@@ -90,12 +90,12 @@
   },
   {
    "category": "Non-app / service issues",
-   "n": 414,
-   "pct": 19.5,
+   "n": 407,
+   "pct": 19.1,
    "subissues": [
     "svc_network",
-    "svc_pricing",
-    "svc_support"
+    "svc_support",
+    "svc_pricing"
    ]
   }
  ],
@@ -105,21 +105,20 @@
    "category": "Bugs & Technical Issues",
    "label": "App blocked by security check ('modified app', USB debugging / Developer Options, VPN)",
    "severity": 3,
-   "n": 13,
-   "pct": 1.3,
+   "n": 11,
+   "pct": 1.1,
    "pct_base": "app feedback",
-   "pct_complaints": 7.6,
-   "n_rule": 9,
-   "n_embedding": 4,
-   "n_negative": 13,
+   "pct_complaints": 6.7,
+   "n_rule": 8,
+   "n_embedding": 3,
+   "n_negative": 11,
    "n_requests": 2,
    "channels": {
-    "Google Play": 12,
-    "Instagram": 1
+    "Google Play": 11
    },
    "priority": "High",
-   "priority_score": 39,
-   "first_seen": "2026-08-26",
+   "priority_score": 33,
+   "first_seen": "2026-09-14",
    "last_seen": "2026-11-07",
    "quotes": [
     {
@@ -170,32 +169,23 @@
    "category": "Bugs & Technical Issues",
    "label": "Can't log in / sign-in & verification code failures",
    "severity": 3,
-   "n": 19,
-   "pct": 2.0,
+   "n": 16,
+   "pct": 1.7,
    "pct_base": "app feedback",
-   "pct_complaints": 11.2,
-   "n_rule": 16,
-   "n_embedding": 3,
-   "n_negative": 19,
+   "pct_complaints": 9.8,
+   "n_rule": 14,
+   "n_embedding": 2,
+   "n_negative": 16,
    "n_requests": 0,
    "channels": {
-    "Google Play": 17,
+    "Google Play": 14,
     "App Store": 2
    },
    "priority": "High",
-   "priority_score": 57,
-   "first_seen": "2026-08-25",
-   "last_seen": "2026-11-11",
+   "priority_score": 48,
+   "first_seen": "2026-09-10",
+   "last_seen": "2026-11-27",
    "quotes": [
-    {
-     "es": "Se actualizó o algo y ya no puedo ingresar. Intento ingresar mi contraseña y me dice que no es la correcta. intento ingresar por OTP y los códigos que envían me dicen que no son correctos. Estoy fuera de mi cuenta otra vez. TODO MAL.",
-     "en": "It was updated or something and I can no longer enter it. I try to enter my password and it tells me that it is not the right one. I try to enter it by OTP and the codes they send tell me that it is not correct. I am out of my account again.",
-     "channel": "Google Play",
-     "date": "25 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=cabfaed9-26ff-433d-acad-67a539861208",
-     "rating": 1.0,
-     "method": "rule"
-    },
     {
      "es": "como es posible que me quedo sin datos y no puedo entrar la app a recargar porque no tengo Internet osea si voy a entrar a recargar es porque obviamente no tengo Internet pero la app requiere Internet para ingresar",
      "en": "as it is possible that I run out of data and I can not enter the app to reload because I do not have Internet so if I am going to go to reload it is because obviously I do not have Internet but the app requires Internet to enter",
@@ -213,10 +203,19 @@
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=d2319e7a-347e-40bb-8e21-b0f440660034",
      "rating": 1.0,
      "method": "rule"
+    },
+    {
+     "es": "No me deja entrar y me estafa no me da mi día gratis me dicen que lo canje y no me dejan estafadores😤ya no me estafen",
+     "en": "He won't let me in and he'll scam me. He won't give me my free day. He'll tell me he'll trade and I won't be let scammers.",
+     "channel": "Google Play",
+     "date": "06 Oct 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=d212a155-090a-4f17-884c-2bdf5dedc3bc",
+     "rating": 1.0,
+     "method": "rule"
     }
    ],
    "request_quotes": [],
-   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=cabfaed9-26ff-433d-acad-67a539861208",
+   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=23541b61-1bba-4bce-9fdb-3d9f7ead9f3c",
    "user_need": "Register and sign in reliably; verification code arrives",
    "product_change": "Fix registration edge cases ('ya está registrado' when it isn't); deliver OTP by SMS without needing mobile data, with resend and voice-call fallback; keep users signed in and stop mid-flow logouts"
   },
@@ -271,22 +270,22 @@
    "category": "Bugs & Technical Issues",
    "label": "Errors / 'under maintenance' / features not working",
    "severity": 2,
-   "n": 34,
-   "pct": 3.5,
+   "n": 33,
+   "pct": 3.4,
    "pct_base": "app feedback",
-   "pct_complaints": 20.0,
+   "pct_complaints": 20.1,
    "n_rule": 33,
-   "n_embedding": 1,
-   "n_negative": 34,
-   "n_requests": 1,
+   "n_embedding": 0,
+   "n_negative": 33,
+   "n_requests": 2,
    "channels": {
-    "Google Play": 28,
+    "Google Play": 27,
     "App Store": 6
    },
    "priority": "High",
-   "priority_score": 68,
-   "first_seen": "2026-08-25",
-   "last_seen": "2026-11-21",
+   "priority_score": 66,
+   "first_seen": "2026-09-02",
+   "last_seen": "2026-11-25",
    "quotes": [
     {
      "es": "Mala, no sirve para lo que realmente se necesita, no entiendo porqué sugieren el uso de la aplicación para realizar pagos si para eso es lo que menos sirve; llevo 4 meses intentando hacer pagos con la tarjeta de crédito y no he podido realizarlos a través la aplicación.",
@@ -307,6 +306,17 @@
      "method": "rule"
     },
     {
+     "es": "Es un engaño ya van dos veces me hacen instalarlo y no me dejan entrar ni siquiera puedo ingresar el codigo porq nunca llega y cuando lo pido de nuevo instantáneamente se esxribe solo el anterior no funciona esto arreglenlo si quieren tener buenas referencias",
+     "en": "It's a hoax they already go twice they make me install it and they don't let me in I can't even enter the code porq never arrives and when I ask again instantly it sxribe only the previous one doesn't work this fix it if they want to have good references",
+     "channel": "Google Play",
+     "date": "25 Nov 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=9d3ae3ff-4449-4597-a9a9-cc93194240e9",
+     "rating": 1.0,
+     "method": "rule"
+    }
+   ],
+   "request_quotes": [
+    {
      "es": "muy mal, cuando recargas en el app con saldo de tarjeta y quieres meter un plan te dise q solo acepta yappy o debido, cuando deberían aceptar el saldo de tarjeta si no pa q tienen la opción de recargar pues si no sirve para nada",
      "en": "very bad, when you reload in the app with card balance and you want to enter a plan you design q only accept yappy or due, when they should accept the card balance if not pa q they have the option to recharge because if it is not useful for nothing",
      "channel": "Google Play",
@@ -316,7 +326,6 @@
      "method": "rule"
     }
    ],
-   "request_quotes": [],
    "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=00cb30d1-59ad-448b-84e8-3564b89772a8",
    "user_need": "An app that opens and completes tasks without generic 'Error' / 'Algo salió mal' messages",
    "product_change": "Replace generic errors with specific, actionable messages; instrument crash/error analytics by screen and app version; prioritise errors on payment and promo screens, where most of these reports sit"
@@ -362,24 +371,24 @@
    "category": "Payments & Transactions",
    "label": "Payments / recharges fail or card is rejected",
    "severity": 3,
-   "n": 18,
+   "n": 17,
    "pct": 1.8,
    "pct_base": "app feedback",
-   "pct_complaints": 10.6,
+   "pct_complaints": 10.4,
    "n_rule": 15,
-   "n_embedding": 3,
-   "n_negative": 18,
+   "n_embedding": 2,
+   "n_negative": 17,
    "n_requests": 0,
    "channels": {
-    "Google Play": 14,
-    "App Store": 2,
+    "Google Play": 12,
+    "App Store": 3,
     "Instagram": 1,
     "X": 1
    },
    "priority": "High",
-   "priority_score": 54,
-   "first_seen": "2026-08-28",
-   "last_seen": "2026-11-17",
+   "priority_score": 51,
+   "first_seen": "2026-09-01",
+   "last_seen": "2026-11-26",
    "quotes": [
     {
      "es": "@MasMovilPanama  @AsepPanama  tengo una denuncia el día de hoy me contacte a través de la app por un problema devuna tarjeta, sin embargo me hackearon mi número de WhatsApp y solicitaban dinero a otras personas.\n\nPero todo fue por contarlo a través del app de Mas Móvil.",
@@ -420,11 +429,11 @@
    "label": "Recharge bonus ('día extra' / extra days) not selectable or not applied",
    "severity": 2,
    "n": 14,
-   "pct": 1.4,
+   "pct": 1.5,
    "pct_base": "app feedback",
-   "pct_complaints": 8.2,
-   "n_rule": 12,
-   "n_embedding": 2,
+   "pct_complaints": 8.5,
+   "n_rule": 13,
+   "n_embedding": 1,
    "n_negative": 13,
    "n_requests": 2,
    "channels": {
@@ -435,7 +444,7 @@
    "priority": "Medium",
    "priority_score": 28,
    "first_seen": "2026-09-20",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-26",
    "quotes": [
     {
      "es": "@MasMovilPanama @Starlink DESINSTALEN LA APLICACION MI APP Q ES PURA PUBLICIDAD ENGAÑOSA NO RECIBES DIAS ADICIONALES PARA NADA LO ÚNICO ES UNA PEDIDERA DE DATOS Y ES UNA APLICACIÓN BRUJA NO SEA Q LES ROBE SUS DATOS Y LES VACIE SUS CUENTAS DESDE COLOMBIA",
@@ -530,22 +539,22 @@
    "category": "Payments & Transactions",
    "label": "Auto-pay / recurring payments can't be set up or fail",
    "severity": 2,
-   "n": 6,
-   "pct": 0.6,
+   "n": 7,
+   "pct": 0.7,
    "pct_base": "app feedback",
-   "pct_complaints": 3.5,
-   "n_rule": 6,
+   "pct_complaints": 4.3,
+   "n_rule": 7,
    "n_embedding": 0,
-   "n_negative": 6,
+   "n_negative": 7,
    "n_requests": 0,
    "channels": {
-    "App Store": 5,
+    "App Store": 6,
     "Google Play": 1
    },
    "priority": "Low",
-   "priority_score": 12,
+   "priority_score": 14,
    "first_seen": "2026-09-10",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-11-24",
    "quotes": [
     {
      "es": "Pago automático de cuenta hogar no funciona. Desde el cambio de App mis cuentas automáticas dejaron de funcionar un mes una sí y un mes una no y para colmo me bloquean el servicio por pago",
@@ -557,21 +566,21 @@
      "method": "rule"
     },
     {
+     "es": "No me deja activar. Llevo meses tratando de activar el auto pago y es por gusto , en las sucursales dicen que tienen que ser por la app y es imposible hacerlos 😡👎",
+     "en": "It does not allow me to activate. I have been trying to activate the auto payment for months and it is by taste , in the branches they say they have to be by the app and it is impossible to make them",
+     "channel": "App Store",
+     "date": "24 Nov 2026",
+     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+     "rating": 1.0,
+     "method": "rule"
+    },
+    {
      "es": "auto pago. no puedo agregar el auto pago porque dice Invalid Account Number",
      "en": "auto pay. I can't add the auto pay because it says Invalid Account Number",
      "channel": "App Store",
      "date": "02 Oct 2026",
      "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
      "rating": 3.0,
-     "method": "rule"
-    },
-    {
-     "es": "No funcionan los pagos recurrentes. Baja calidad de la aplicación los pagos recurrentes históricamente no han funcionado el pago con tarjeta históricamente tampoco ha funcionado hace imposible la función más importante que tiene que es de facilitar el pago al usuario y así evitar tanto filas en las agencias como la nec",
-     "en": "Recurrent payments do not work. Low quality of the application recurring payments historically have not worked the card payment historically has not worked either making impossible the most important function that has to be to facilitate payment to the user and thus avoid both rows in the agencies as the need to have t",
-     "channel": "App Store",
-     "date": "30 Sep 2026",
-     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
-     "rating": 1.0,
      "method": "rule"
     }
    ],
@@ -585,23 +594,23 @@
    "category": "Payments & Transactions",
    "label": "Phone balance / scratch-card credit can't be used for promos or packages",
    "severity": 2,
-   "n": 8,
-   "pct": 0.8,
+   "n": 9,
+   "pct": 0.9,
    "pct_base": "app feedback",
-   "pct_complaints": 4.7,
-   "n_rule": 7,
+   "pct_complaints": 5.5,
+   "n_rule": 8,
    "n_embedding": 1,
-   "n_negative": 7,
+   "n_negative": 8,
    "n_requests": 3,
    "channels": {
-    "Google Play": 6,
+    "Google Play": 7,
     "Instagram": 1,
     "TikTok": 1
    },
    "priority": "Low",
-   "priority_score": 16,
+   "priority_score": 18,
    "first_seen": "2026-09-07",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-11-26",
    "quotes": [
     {
      "es": "No, es Justo no poder acceder a los beneficios de data +1 día , Con el Saldo de tarjeta raspa, ya que solo se aplica a la Promoción con Recarga vía Yappy /débito /Clave. Igual uno esta pagando por la tarjeta deberia poder tener el mismo beneficio al usar la app.",
@@ -652,9 +661,9 @@
    "label": "Limited payment methods (Yappy-only offers, card/ACH options)",
    "severity": 2,
    "n": 13,
-   "pct": 1.3,
+   "pct": 1.4,
    "pct_base": "app feedback",
-   "pct_complaints": 7.6,
+   "pct_complaints": 7.9,
    "n_rule": 13,
    "n_embedding": 0,
    "n_negative": 12,
@@ -788,23 +797,23 @@
    "category": "Account & Services",
    "label": "Rewards (premios, cupones, puntos, giros) unclear, expiring or not delivered",
    "severity": 1,
-   "n": 31,
-   "pct": 3.2,
+   "n": 33,
+   "pct": 3.4,
    "pct_base": "app feedback",
-   "pct_complaints": 18.2,
-   "n_rule": 31,
-   "n_embedding": 0,
-   "n_negative": 30,
+   "pct_complaints": 20.1,
+   "n_rule": 32,
+   "n_embedding": 1,
+   "n_negative": 32,
    "n_requests": 3,
    "channels": {
-    "Google Play": 26,
-    "App Store": 3,
+    "Google Play": 27,
+    "App Store": 4,
     "Instagram": 2
    },
    "priority": "Medium",
-   "priority_score": 31,
+   "priority_score": 33,
    "first_seen": "2026-09-01",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-25",
    "quotes": [
     {
      "es": "Decepcionado de esta compañia de mas movil. engañan a la gente con premios falsos. estaba acumulando puntos en la aplicación para reclamar el celular y cuando me faltaba poco me quitaron los puntos y eliminaron los premios eso fue un descaro. y todo sin previo aviso. eso es una estafa y engaño descarado.",
@@ -863,22 +872,32 @@
    "category": "Account & Services",
    "label": "Plans / packages: can't find, buy or change in app",
    "severity": 2,
-   "n": 4,
-   "pct": 0.4,
+   "n": 5,
+   "pct": 0.5,
    "pct_base": "app feedback",
-   "pct_complaints": 2.4,
-   "n_rule": 3,
+   "pct_complaints": 3.0,
+   "n_rule": 4,
    "n_embedding": 1,
-   "n_negative": 2,
+   "n_negative": 3,
    "n_requests": 3,
    "channels": {
-    "Google Play": 4
+    "Google Play": 4,
+    "App Store": 1
    },
    "priority": "Low",
-   "priority_score": 8,
+   "priority_score": 10,
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-11-19",
    "quotes": [
+    {
+     "es": "Error de recarga. Primero, deben mejorar el resultado en la app, ya que la misma indica que se puede comprar un paquete promocional pero al intentarlo manda a recargar, al recargar entonces no se puede aprovechar la promoción, muy mal!",
+     "en": "Recharge error. First, you must improve the result in the app, as it indicates that you can buy a promotional package but when trying it sends to reload, when reloading then you can not take advantage of the promotion, very bad!",
+     "channel": "App Store",
+     "date": "19 Nov 2026",
+     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+     "rating": 2.0,
+     "method": "rule"
+    },
     {
      "es": "te obliga a comprar el paquete que la app quiere, cuando intento comprar me da error y error y error, si escojo la recomendada, esa si me lo permite... y ello después de cobrarme la recarga y no activar. no me gusta, ni un poco",
      "en": "forces you to buy the package that the app wants, when I try to buy it gives me error and error and error, if I choose the recommended one, that if I allow it... and that after charging me the recharge and not activate. I do not like, not a bit",
@@ -896,7 +915,9 @@
      "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=28b35cf0-b326-4489-a956-c4a0e198f8b0",
      "rating": 4.0,
      "method": "rule"
-    },
+    }
+   ],
+   "request_quotes": [
     {
      "es": "Me encanta soy usuario de ustedes y de tigo me parece que deberían también poner dentro del app un medidor en tiempo real de cuanto se ha consumido de data, minutos o hot-spot aparte de que ya tienen la fecha de vencimiento del plan que eso está excelente adicional hise actualización de un chip de claro hace ya 1 mes y",
      "en": "I love I'm a user of you and you think you should also put inside the app a real-time meter of how much you have consumed of data, minutes or hot-spot apart from that you already have the expiration date of the plan that that is excellent additional had update of a clear chip already 1 month ago and unfortunately in yo",
@@ -907,8 +928,7 @@
      "method": "embedding"
     }
    ],
-   "request_quotes": [],
-   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=1845d2a8-58a2-450d-9b9c-6f1b3a8dd466",
+   "evidence_url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
    "user_need": "Find, buy and change plans or packages in the app",
    "product_change": "Make the package catalogue always visible (even with no data); add 'change my plan'; confirm activation immediately after purchase"
   },
@@ -917,22 +937,31 @@
    "category": "Account & Services",
    "label": "Manage multiple lines / add or link a number or account",
    "severity": 1,
-   "n": 2,
-   "pct": 0.2,
+   "n": 3,
+   "pct": 0.3,
    "pct_base": "app feedback",
-   "pct_complaints": 1.2,
-   "n_rule": 2,
+   "pct_complaints": 1.8,
+   "n_rule": 3,
    "n_embedding": 0,
-   "n_negative": 2,
+   "n_negative": 3,
    "n_requests": 0,
    "channels": {
-    "App Store": 2
+    "App Store": 3
    },
    "priority": "Low",
-   "priority_score": 2,
+   "priority_score": 3,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-22",
    "quotes": [
+    {
+     "es": "Servicio a medias. No me deja vincular mi cuenta residencial porque sale que está vinculada a otra cuenta, deben hacer mas amigable la app, demasiadas validaciones si lo que uno quiere es pagarle, pero para cobrar si estan al dia",
+     "en": "Half service. It does not let me link my residential account because it comes out that it is linked to another account, they must make the app more friendly, too many validations if what one wants is to pay you, but to charge if they are up to date",
+     "channel": "App Store",
+     "date": "22 Nov 2026",
+     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+     "rating": 4.0,
+     "method": "rule"
+    },
     {
      "es": "No deja vincular. No deja vincular las cuentas que mantengo que son aún más viejas que la actual",
      "en": "It doesn't let you link the accounts I keep that are even older than the current one.",
@@ -954,9 +983,9 @@
    "label": "App needs mobile data / doesn't work on Wi-Fi or with zero balance",
    "severity": 3,
    "n": 13,
-   "pct": 1.3,
+   "pct": 1.4,
    "pct_base": "app feedback",
-   "pct_complaints": 7.6,
+   "pct_complaints": 7.9,
    "n_rule": 10,
    "n_embedding": 3,
    "n_negative": 12,
@@ -1027,31 +1056,22 @@
    "category": "Connectivity & Accessibility",
    "label": "Forced or broken updates",
    "severity": 2,
-   "n": 2,
-   "pct": 0.2,
+   "n": 1,
+   "pct": 0.1,
    "pct_base": "app feedback",
-   "pct_complaints": 1.2,
-   "n_rule": 2,
+   "pct_complaints": 0.6,
+   "n_rule": 1,
    "n_embedding": 0,
-   "n_negative": 2,
+   "n_negative": 1,
    "n_requests": 0,
    "channels": {
-    "Google Play": 2
+    "Google Play": 1
    },
    "priority": "Low",
-   "priority_score": 4,
-   "first_seen": "2026-08-28",
+   "priority_score": 2,
+   "first_seen": "2026-10-01",
    "last_seen": "2026-10-01",
    "quotes": [
-    {
-     "es": "Desde la última actualización no he podido pagar online desde la aplicación",
-     "en": "Since the last update I have not been able to pay online since the application",
-     "channel": "Google Play",
-     "date": "28 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=09829383-7907-4bae-8bef-b015417284b9",
-     "rating": 2.0,
-     "method": "rule"
-    },
     {
      "es": "demaciadas actualizaciones a cada rato y subidas de precio sin previo aviso tanto prepago como postpago y reduccion de beneficio en planes, no hay ningún beneficio en mi+ app siendo prepago y encima la app debe funcionar free sin datos porque si o si hay que tener datos para estar entrando pa eso sale mejor el metodo t",
      "en": "Every time you have lost updates and price increases without prior notice both prepaid and postpaid and reduction of profit in plans, there is no benefit in my + app being prepaid and above the app must run free without data because if or if you have to have data to be entering pa that better goes the traditional metho",
@@ -1063,7 +1083,7 @@
     }
    ],
    "request_quotes": [],
-   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=09829383-7907-4bae-8bef-b015417284b9",
+   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=2669a4e2-9309-4629-8415-0d79d05bd940",
    "user_need": "Updates that don't break payments",
    "product_change": "Add release regression tests on payment flows; staged rollouts with crash/error gates"
   },
@@ -1072,32 +1092,23 @@
    "category": "UX & Navigation",
    "label": "Hard to use / confusing navigation / worse after redesign",
    "severity": 1,
-   "n": 4,
-   "pct": 0.4,
+   "n": 3,
+   "pct": 0.3,
    "pct_base": "app feedback",
-   "pct_complaints": 2.4,
-   "n_rule": 4,
+   "pct_complaints": 1.8,
+   "n_rule": 3,
    "n_embedding": 0,
-   "n_negative": 4,
+   "n_negative": 3,
    "n_requests": 0,
    "channels": {
-    "Google Play": 2,
-    "App Store": 2
+    "App Store": 2,
+    "Google Play": 1
    },
    "priority": "Low",
-   "priority_score": 4,
-   "first_seen": "2026-08-31",
+   "priority_score": 3,
+   "first_seen": "2026-10-01",
    "last_seen": "2026-11-13",
    "quotes": [
-    {
-     "es": "Poco intuitiva e informativa, solo sirve para pagar... no te muestra ninguna información relevante de tus cuentas... Los menos se sienten vacíos y sin sentido... la app de Tigo le da 3 vueltas...",
-     "en": "Unintuitive and informative, it only serves to pay... it doesn't show you any relevant information about your accounts... The least feel empty and meaningless... Tigo's app gives you 3 spins...",
-     "channel": "Google Play",
-     "date": "31 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=c468767e-ce2f-4072-a183-42acd2f78a7b",
-     "rating": 1.0,
-     "method": "rule"
-    },
     {
      "es": "Confusión. Estoy intentando realizar los pasos que me envían y no sale como es",
      "en": "I'm trying to do the steps they send me and it doesn't go the way it is.",
@@ -1118,7 +1129,7 @@
     }
    ],
    "request_quotes": [],
-   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=c468767e-ce2f-4072-a183-42acd2f78a7b",
+   "evidence_url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
    "user_need": "Clearer information about accounts",
    "product_change": "Surface account details (plan, usage, due date) on the home screen"
   },
@@ -1127,21 +1138,21 @@
    "category": "UX & Navigation",
    "label": "Slow app / takes long to load",
    "severity": 1,
-   "n": 6,
-   "pct": 0.6,
+   "n": 5,
+   "pct": 0.5,
    "pct_base": "app feedback",
-   "pct_complaints": 3.5,
+   "pct_complaints": 3.0,
    "n_rule": 5,
-   "n_embedding": 1,
-   "n_negative": 6,
+   "n_embedding": 0,
+   "n_negative": 5,
    "n_requests": 0,
    "channels": {
-    "Google Play": 5,
+    "Google Play": 4,
     "App Store": 1
    },
    "priority": "Low",
-   "priority_score": 6,
-   "first_seen": "2026-08-26",
+   "priority_score": 5,
+   "first_seen": "2026-09-03",
    "last_seen": "2026-11-01",
    "quotes": [
     {
@@ -1228,22 +1239,22 @@
    "category": "Missing Features",
    "label": "Other explicit feature requests",
    "severity": 1,
-   "n": 8,
-   "pct": 0.8,
+   "n": 7,
+   "pct": 0.7,
    "pct_base": "app feedback",
-   "pct_complaints": 4.7,
+   "pct_complaints": 4.3,
    "n_rule": 7,
-   "n_embedding": 1,
-   "n_negative": 3,
-   "n_requests": 8,
+   "n_embedding": 0,
+   "n_negative": 2,
+   "n_requests": 7,
    "channels": {
-    "Google Play": 7,
-    "App Store": 1
+    "Google Play": 5,
+    "App Store": 2
    },
    "priority": "Low",
-   "priority_score": 8,
-   "first_seen": "2026-08-28",
-   "last_seen": "2026-11-04",
+   "priority_score": 7,
+   "first_seen": "2026-09-03",
+   "last_seen": "2026-11-16",
    "quotes": [
     {
      "es": "Muy buena aplicación la verdad pero lo único que se me complica es que cuando me quedo sin Internet no me deja la cual se Debería mejorar porque claramente es una app la cual requiere Internet para poder usar y también. Agreguen juegos y más cosas para divertirse y disfrutar . En fin muy bueno la señal de los canales",
@@ -1255,11 +1266,11 @@
      "method": "rule"
     },
     {
-     "es": "Deberían incluir los planes post pago y dar más promociones de data pre pago, no hay nada bueno, podrían tener promos de redes sociales, o WhatsApp por mes, cosas así",
-     "en": "They should include post-payment plans and give more pre-paid data promotions, there's nothing good, they could have social media promos, or WhatsApp per month, things like that.",
-     "channel": "Google Play",
-     "date": "28 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=ef677ed4-8e58-4a09-b159-db8ccc52972a",
+     "es": "DEVOLUCIONES. Deberían tener la opción de devoluciones de saldo",
+     "en": "RETURNS. You should have the option of balance returns",
+     "channel": "App Store",
+     "date": "16 Nov 2026",
+     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
      "rating": 3.0,
      "method": "rule"
     },
@@ -1302,26 +1313,26 @@
    "category": "Non-app / service issues",
    "label": "Network signal, coverage & outages",
    "severity": 2,
-   "n": 244,
-   "pct": 11.5,
+   "n": 241,
+   "pct": 11.3,
    "pct_base": "all feedback",
-   "pct_complaints": 58.9,
-   "n_rule": 244,
+   "pct_complaints": 59.2,
+   "n_rule": 241,
    "n_embedding": 0,
-   "n_negative": 209,
-   "n_requests": 22,
+   "n_negative": 205,
+   "n_requests": 20,
    "channels": {
-    "Instagram": 122,
-    "TikTok": 37,
-    "X": 30,
+    "Instagram": 118,
+    "TikTok": 38,
+    "X": 31,
     "Google Play": 26,
     "Facebook": 24,
-    "App Store": 5
+    "App Store": 4
    },
    "priority": "High",
-   "priority_score": 488,
-   "first_seen": "2026-08-25",
-   "last_seen": "2026-11-22",
+   "priority_score": 482,
+   "first_seen": "2026-09-01",
+   "last_seen": "2026-11-28",
    "quotes": [
     {
      "es": "a veces sale que no puedo pagar porque \"no tengo internet\", y hay veces en las que pago y no dan los puntos mas",
@@ -1380,25 +1391,25 @@
    "category": "Non-app / service issues",
    "label": "Price increases, bill hikes & expensive plans",
    "severity": 2,
-   "n": 113,
-   "pct": 5.3,
+   "n": 103,
+   "pct": 4.8,
    "pct_base": "all feedback",
-   "pct_complaints": 27.3,
-   "n_rule": 113,
+   "pct_complaints": 25.3,
+   "n_rule": 103,
    "n_embedding": 0,
-   "n_negative": 95,
-   "n_requests": 5,
+   "n_negative": 86,
+   "n_requests": 4,
    "channels": {
-    "Instagram": 60,
-    "X": 21,
-    "Google Play": 18,
+    "Instagram": 52,
+    "X": 20,
+    "Google Play": 17,
     "App Store": 6,
     "TikTok": 6,
     "Facebook": 2
    },
    "priority": "High",
-   "priority_score": 226,
-   "first_seen": "2026-08-25",
+   "priority_score": 206,
+   "first_seen": "2026-09-01",
    "last_seen": "2026-11-22",
    "quotes": [
     {
@@ -1431,21 +1442,21 @@
    ],
    "request_quotes": [
     {
-     "es": "La promoción que tienen de HOLA LUCHO ES. ENGAÑOSA. HACEN VER QUE TE REGALAN UN TV Y NO ES CIERTO. PORFA PONGAN LOS ANUNCIOS COMO SON EN REALIDAD. O DIGA TEREGALAMOS. EL TV A MITAD DE. PRECIO INCLUIDO. EN. MENSUALIDAD EL RESTO EN PAGOS DE.... GRACIAS",
-     "en": "The promotion they have of Hola Lucho is. Foolish. They make you see that they give you a TV and it is not closed. PORFA PONG THE ANNOUNCEMENTS AS THEY ARE REALITY. OR SAY WE TELEGALATE. THE TV AT MIDDLE. PRICE INCLUDED. IN. MONTHUALITY THE REST IN PAYMENTS OF.... THANKS",
-     "channel": "Google Play",
-     "date": "30 Aug 2026",
-     "url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=9017977f-35d3-4a94-9096-cd57aefb9db1",
-     "rating": 1.0,
-     "method": null
-    },
-    {
      "es": "Hasta cuando esta gente va a estar aumentando las tarifas arbitrariamente @aseppanama ya es hora que le pongan cascabel a este gato",
      "en": "Even when these people are going to be arbitrarily increasing rates @aseppanama it's time they put rattles on this cat",
      "channel": "Instagram",
      "date": "28 Sep 2026",
      "url": "https://www.instagram.com/p/DdwK_x_s9wK/",
      "rating": null,
+     "method": null
+    },
+    {
+     "es": "MEJOREN LA ATENCIÓN. No cobren lo que no es, no sean groseros y sobre todo, NO SUBAN MÁS LOS PRECIOS O ME LES VOY",
+     "en": "Don't get what it isn't, don't be rude and above all, don't get any more price or I'm coming.",
+     "channel": "App Store",
+     "date": "08 Sep 2026",
+     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+     "rating": 1.0,
      "method": null
     }
    ],
@@ -1458,36 +1469,27 @@
    "category": "Non-app / service issues",
    "label": "Customer service & call-centre experience",
    "severity": 2,
-   "n": 110,
+   "n": 111,
    "pct": 5.2,
    "pct_base": "all feedback",
-   "pct_complaints": 26.6,
-   "n_rule": 110,
+   "pct_complaints": 27.3,
+   "n_rule": 111,
    "n_embedding": 0,
-   "n_negative": 96,
-   "n_requests": 12,
+   "n_negative": 98,
+   "n_requests": 11,
    "channels": {
-    "Instagram": 53,
-    "X": 26,
+    "Instagram": 55,
+    "X": 25,
     "Facebook": 17,
     "App Store": 7,
     "Google Play": 4,
     "TikTok": 3
    },
    "priority": "High",
-   "priority_score": 220,
-   "first_seen": "2026-08-28",
-   "last_seen": "2026-11-22",
+   "priority_score": 222,
+   "first_seen": "2026-09-01",
+   "last_seen": "2026-11-28",
    "quotes": [
-    {
-     "es": "No puedo registrarme. Me pide ingresar un código de verificación pero hace rato estoy esperándolo y nada que me llega",
-     "en": "He asks me to enter a verification code, but I've been waiting for him for a while and nothing comes to me.",
-     "channel": "App Store",
-     "date": "31 Aug 2026",
-     "url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
-     "rating": 1.0,
-     "method": "rule"
-    },
     {
      "es": "muy mal asesoramiento del asesor comercial Anderson martinez, donde la fecha 19 de agosto del 2026 , informa que llega la factura pospago y hogar el mismo día que vence el de hogar pero hoy 4 de septiembre llega un mensaje que el plan vence , solo ha pasado 14 días y ya están cobrando , donde informa que en un mes se p",
      "en": "very bad advice from the commercial advisor Anderson Martinez, where the date August 19, 2026, reports that the postpaid bill arrives and home the same day that the home one expires but today 4 September arrives a message that the plan expires, it has only been 14 days and are already charging, where it reports that in",
@@ -1505,6 +1507,15 @@
      "url": "https://www.instagram.com/p/DdjS5F9R62i/",
      "rating": null,
      "method": "rule"
+    },
+    {
+     "es": "Señores +MOVIL, RESPONDAN LAS LLAMADAS AL SERVICIO TECNICO, QUIEREN +CUENTAS X -CERO ATENCION AL CLIENTE... Llevo dos reclamos que dejan colgados x+ de 15 minutos... en dos ocasiones diferentes... COMO PUEDEN OFRECER PROMOCIKNES Y SERVICIO SIN ATENDER A CLIENTES QUE LLEVAMOS AÑOS CANSADOS DEL MAL SERVICIO QUE PRESTAN",
+     "en": "Gentlemen + MOBILE, answer the calls to the technical service, want +COUNTS X -CLOSURE ATTENTION TO THE CLIENT... I carry two claims that leave hanging x+ 15 minutes... on two different occasions... HOW CAN YOU PROVE PROMOCIKNES AND SERVICE WITHOUT ATTENDING TO CLIENTS THAT WE TAKE YEARS CHANGES FROM THE SERVICE THEY P",
+     "channel": "Instagram",
+     "date": "21 Nov 2026",
+     "url": "https://www.instagram.com/p/Df-ySxJxR7b/",
+     "rating": null,
+     "method": null
     }
    ],
    "request_quotes": [
@@ -1527,7 +1538,7 @@
      "method": null
     }
    ],
-   "evidence_url": "https://apps.apple.com/pa/app/mi-mas/id1391146262?see-all=reviews",
+   "evidence_url": "https://play.google.com/store/apps/details?id=com.cwp.app&hl=es&gl=PA&reviewId=4e16a44b-215b-4c09-8134-c6d97ce2327e",
    "user_need": "Faster, one-channel resolution",
    "product_change": "Non-app: customer care. In-app: case tracking with status, and chat handoff that keeps context (no call → chat → branch runaround)"
   }
